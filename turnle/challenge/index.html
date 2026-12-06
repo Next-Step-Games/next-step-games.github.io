@@ -62,7 +62,7 @@
   var code = params.get("c") || "";
   var picture = params.get("p") || "";
   var f = code.split(".").map(function (x) { return parseInt(x, 10); });
-  var valid = /^[0-9.\-]+$/.test(code) && (f.length === 10 || f.length === 13) && f[0] === 1;
+  var valid = /^[0-9.\-]+$/.test(code) && (f.length === 11 || f.length === 14) && f[0] === 1;
 
   function set(id, text) { document.getElementById(id).textContent = text; }
   function time(s) { s = Math.max(0, s | 0); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
@@ -77,15 +77,15 @@
   var query = "c=" + encodeURIComponent(code) + (picture ? "&p=" + encodeURIComponent(picture) : "");
   var play = "https://play.google.com/store/apps/details?id=com.nextstepgames.turnle";
   if (valid) {
-    var answer = f.length === 13 && f[10] >= 0;
+    var answer = f.length === 14 && f[11] >= 0;
     var mode = t.modes[f[2]] || "";
     var what = f[1] === 1 ? t.daily + " #" + f[4] : mode + " " + f[3] + "×" + f[3] + (f[2] === 2 ? "" : " · " + t.level + " " + f[4]);
     set("what", what);
     if (answer) {
       set("title", t.answer);
-      set("score", t.you + ": " + score(f[7], f[8]) + "  ·  " + t.friend + ": " + score(f[10], f[11]));
-    } else if (f[7] >= 0) {
-      set("score", t.friend + ": " + score(f[7], f[8]));
+      set("score", t.you + ": " + score(f[8], f[9]) + "  ·  " + t.friend + ": " + score(f[11], f[12]));
+    } else if (f[8] >= 0) {
+      set("score", t.friend + ": " + score(f[8], f[9]));
     }
     play += "&referrer=" + encodeURIComponent(query);
     document.getElementById("get").href = play;
