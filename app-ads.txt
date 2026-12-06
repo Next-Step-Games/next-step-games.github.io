@@ -1,4 +1,5 @@
 google.com, pub-1514524571620999, DIRECT, f08c47fec0942fa0
+vungle.com, 6b15c4ad379020c8399fac4b, DIRECT, c107d686becd2d77
 adform.com, 716, RESELLER
 admanmedia.com, 2153, RESELLER
 admanmedia.com, 2242, RESELLER
