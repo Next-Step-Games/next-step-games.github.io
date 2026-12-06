@@ -27,7 +27,7 @@
 <body>
 <!-- Friend challenge page of Turnle (Rotate-to-Get-Row-Game: Assets/Scripts/Challenges/ChallengeLinks.cs).
      The game shares https://www.nextstepgames.net/turnle/challenge/?c=CODE&p=PHOTO. This page shows the challenge and opens
-     the game with turnle://challenge?c=...&p=... (Android intent link), or Google Play with the same fields in the
+     the game with turnle://challenge?c=...&p=...&n=...&r=... (Android intent link), or Google Play with the same fields in the
      install referrer, so the challenge waits in the game after installing. Nothing is sent anywhere from here. -->
 <main class="challenge">
   <img class="icon" src="../../images/turnle.png" alt="Turnle">
@@ -61,6 +61,10 @@
   var params = new URLSearchParams(location.search);
   var code = params.get("c") || "";
   var picture = params.get("p") || "";
+  // Nicknames of the challenger (n, the result in the code's From) and of the friend who answered (r).
+  function name(x) { return (x || "").replace(/[\u0000-\u001f]/g, " ").trim().slice(0, 16); }
+  var fromName = name(params.get("n"));
+  var replyName = name(params.get("r"));
   var f = code.split(".").map(function (x) { return parseInt(x, 10); });
   var valid = /^[0-9.\-]+$/.test(code) && (f.length === 11 || f.length === 14) && f[0] === 1;
 
@@ -74,7 +78,8 @@
   set("get", t.get);
   set("note", t.note);
 
-  var query = "c=" + encodeURIComponent(code) + (picture ? "&p=" + encodeURIComponent(picture) : "");
+  var query = "c=" + encodeURIComponent(code) + (picture ? "&p=" + encodeURIComponent(picture) : "") +
+    (fromName ? "&n=" + encodeURIComponent(fromName) : "") + (replyName ? "&r=" + encodeURIComponent(replyName) : "");
   var play = "https://play.google.com/store/apps/details?id=com.nextstepgames.turnle";
   if (valid) {
     var answer = f.length === 14 && f[11] >= 0;
@@ -83,9 +88,9 @@
     set("what", what);
     if (answer) {
       set("title", t.answer);
-      set("score", t.you + ": " + score(f[8], f[9]) + "  ·  " + t.friend + ": " + score(f[11], f[12]));
+      set("score", t.you + ": " + score(f[8], f[9]) + "  ·  " + (replyName || t.friend) + ": " + score(f[11], f[12]));
     } else if (f[8] >= 0) {
-      set("score", t.friend + ": " + score(f[8], f[9]));
+      set("score", (fromName || t.friend) + ": " + score(f[8], f[9]));
     }
     play += "&referrer=" + encodeURIComponent(query);
     document.getElementById("get").href = play;
