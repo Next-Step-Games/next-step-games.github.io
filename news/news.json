@@ -1,0 +1,201 @@
+{
+  "items": [
+    {
+      "id": "2026-12-promo-turnle",
+      "promotedApp": "com.nextstepgames.turnle",
+      "start": "2026-12-11",
+      "popup": true,
+      "priority": 2,
+      "imageUrl": "https://www.nextstepgames.net/news/images/turnle.jpg",
+      "url": "https://play.google.com/store/apps/details?id=com.nextstepgames.turnle",
+      "texts": [
+        {
+          "lang": "en",
+          "title": "Turnle: daily photo puzzle",
+          "body": "A relaxing photo puzzle with a new picture every day. Slide whole rows and columns to put the photo back together."
+        },
+        {
+          "lang": "fi",
+          "title": "Turnle: päivän kuvapulma",
+          "body": "Rentouttava kuvapulma, jossa on joka päivä uusi kuva. Liu'uta rivejä ja sarakkeita ja kokoa kuva ehjäksi."
+        },
+        {
+          "lang": "sv",
+          "title": "Turnle: dagens bildpussel",
+          "body": "Ett avkopplande bildpussel med en ny bild varje dag. Skjut hela rader och kolumner för att få ihop bilden igen."
+        },
+        {
+          "lang": "de",
+          "title": "Turnle: tägliches Fotopuzzle",
+          "body": "Ein entspannendes Fotopuzzle mit einem neuen Bild jeden Tag. Verschiebe ganze Reihen und Spalten, bis das Foto wieder stimmt."
+        },
+        {
+          "lang": "fr",
+          "title": "Turnle : le puzzle photo du jour",
+          "body": "Un puzzle photo relaxant avec une nouvelle image chaque jour. Fais glisser lignes et colonnes pour reconstituer la photo."
+        },
+        {
+          "lang": "es",
+          "title": "Turnle: puzle de fotos diario",
+          "body": "Un puzle de fotos relajante con una imagen nueva cada día. Desliza filas y columnas enteras para recomponer la foto."
+        },
+        {
+          "lang": "it",
+          "title": "Turnle: il puzzle fotografico del giorno",
+          "body": "Un puzzle fotografico rilassante con una nuova immagine ogni giorno. Fai scorrere righe e colonne per ricomporre la foto."
+        },
+        {
+          "lang": "pt",
+          "title": "Turnle: quebra-cabeça de fotos diário",
+          "body": "Um quebra-cabeça de fotos relaxante com uma imagem nova todo dia. Deslize linhas e colunas inteiras para montar a foto de novo."
+        },
+        {
+          "lang": "nl",
+          "title": "Turnle: dagelijkse fotopuzzel",
+          "body": "Een ontspannende fotopuzzel met elke dag een nieuwe foto. Schuif hele rijen en kolommen tot de foto weer klopt."
+        },
+        {
+          "lang": "pl",
+          "title": "Turnle: codzienna układanka ze zdjęć",
+          "body": "Relaksująca układanka z nowym zdjęciem każdego dnia. Przesuwaj całe rzędy i kolumny, aby ułożyć zdjęcie."
+        },
+        {
+          "lang": "tr",
+          "title": "Turnle: günlük fotoğraf bulmacası",
+          "body": "Her gün yeni bir resimle rahatlatıcı bir fotoğraf bulmacası. Fotoğrafı yeniden birleştirmek için satır ve sütunları kaydır."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-promo-tic-tac-roll",
+      "promotedApp": "com.NextStepGames.TicTacRoll",
+      "start": "2026-12-11",
+      "popup": true,
+      "priority": 1,
+      "imageUrl": "https://www.nextstepgames.net/news/images/tic-tac-roll.jpg",
+      "url": "https://play.google.com/store/apps/details?id=com.NextStepGames.TicTacRoll",
+      "texts": [
+        {
+          "lang": "en",
+          "title": "Tic Tac Roll",
+          "body": "Tic tac toe with a twist: push your pieces in from the edges and knock your opponent out of line. Play against the computer or online with friends."
+        },
+        {
+          "lang": "fi",
+          "title": "Tic Tac Roll",
+          "body": "Ristinolla uudella twistillä: työnnä nappulat laudalle reunoilta ja tönäise vastustaja pois rivistä. Pelaa tietokonetta vastaan tai netissä kavereiden kanssa."
+        },
+        {
+          "lang": "sv",
+          "title": "Tic Tac Roll",
+          "body": "Luffarschack med en twist: skjut in dina pjäser från kanterna och knuffa motståndaren ur raden. Spela mot datorn eller online med vänner."
+        },
+        {
+          "lang": "de",
+          "title": "Tic Tac Roll",
+          "body": "Tic Tac Toe mit Twist: Schiebe deine Steine vom Rand aufs Brett und stoße deinen Gegner aus der Reihe. Spiele gegen den Computer oder online mit Freunden."
+        },
+        {
+          "lang": "fr",
+          "title": "Tic Tac Roll",
+          "body": "Le morpion revisité : pousse tes pions depuis les bords et sors ton adversaire de sa ligne. Joue contre l'ordinateur ou en ligne avec tes amis."
+        },
+        {
+          "lang": "es",
+          "title": "Tic Tac Roll",
+          "body": "Tres en raya con un giro: empuja tus fichas desde los bordes y saca a tu rival de la línea. Juega contra el ordenador o en línea con amigos."
+        },
+        {
+          "lang": "it",
+          "title": "Tic Tac Roll",
+          "body": "Il tris con una svolta: spingi le tue pedine dai bordi e butta fuori fila l'avversario. Gioca contro il computer o online con gli amici."
+        },
+        {
+          "lang": "pt",
+          "title": "Tic Tac Roll",
+          "body": "Jogo da velha com um toque diferente: empurre suas peças pelas bordas e tire o adversário da linha. Jogue contra o computador ou online com amigos."
+        },
+        {
+          "lang": "nl",
+          "title": "Tic Tac Roll",
+          "body": "Boter, kaas en eieren met een twist: schuif je stukken vanaf de rand erin en duw je tegenstander uit de rij. Speel tegen de computer of online met vrienden."
+        },
+        {
+          "lang": "pl",
+          "title": "Tic Tac Roll",
+          "body": "Kółko i krzyżyk z twistem: wsuwaj pionki od krawędzi i wybijaj przeciwnika z linii. Graj z komputerem albo online ze znajomymi."
+        },
+        {
+          "lang": "tr",
+          "title": "Tic Tac Roll",
+          "body": "Farklı bir XOX: taşlarını kenarlardan iterek sok ve rakibini sırasından düşür. Bilgisayara karşı ya da arkadaşlarınla çevrim içi oyna."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-promo-treasure-airplane",
+      "promotedApp": "com.NextStepGames.TreasureAirplane",
+      "start": "2026-12-11",
+      "popup": false,
+      "priority": 0,
+      "url": "https://play.google.com/store/apps/details?id=com.NextStepGames.TreasureAirplane",
+      "texts": [
+        {
+          "lang": "en",
+          "title": "Treasure Airplane",
+          "body": "Fly through checkpoints, dodge obstacles and collect coins as fast as you can. 15 levels with their own leaderboards."
+        },
+        {
+          "lang": "fi",
+          "title": "Treasure Airplane",
+          "body": "Lennä tarkistuspisteiden läpi, väistele esteitä ja kerää kolikoita niin nopeasti kuin pystyt. 15 tasoa omine tulostauluineen."
+        },
+        {
+          "lang": "sv",
+          "title": "Treasure Airplane",
+          "body": "Flyg genom kontrollpunkter, undvik hinder och samla mynt så snabbt du kan. 15 banor med egna topplistor."
+        },
+        {
+          "lang": "de",
+          "title": "Treasure Airplane",
+          "body": "Fliege durch Checkpoints, weiche Hindernissen aus und sammle so schnell wie möglich Münzen. 15 Level mit eigenen Bestenlisten."
+        },
+        {
+          "lang": "fr",
+          "title": "Treasure Airplane",
+          "body": "Traverse les points de contrôle, évite les obstacles et ramasse les pièces le plus vite possible. 15 niveaux avec leur propre classement."
+        },
+        {
+          "lang": "es",
+          "title": "Treasure Airplane",
+          "body": "Vuela por los puntos de control, esquiva obstáculos y recoge monedas lo más rápido que puedas. 15 niveles con sus propias clasificaciones."
+        },
+        {
+          "lang": "it",
+          "title": "Treasure Airplane",
+          "body": "Vola attraverso i checkpoint, schiva gli ostacoli e raccogli monete il più in fretta possibile. 15 livelli con le loro classifiche."
+        },
+        {
+          "lang": "pt",
+          "title": "Treasure Airplane",
+          "body": "Voe pelos pontos de controle, desvie dos obstáculos e colete moedas o mais rápido que puder. 15 fases com rankings próprios."
+        },
+        {
+          "lang": "nl",
+          "title": "Treasure Airplane",
+          "body": "Vlieg door checkpoints, ontwijk obstakels en verzamel zo snel mogelijk munten. 15 levels met hun eigen ranglijsten."
+        },
+        {
+          "lang": "pl",
+          "title": "Treasure Airplane",
+          "body": "Przelatuj przez punkty kontrolne, omijaj przeszkody i zbieraj monety jak najszybciej. 15 poziomów z własnymi rankingami."
+        },
+        {
+          "lang": "tr",
+          "title": "Treasure Airplane",
+          "body": "Kontrol noktalarından geç, engellerden kaç ve olabildiğince hızlı altın topla. Kendi liderlik tablolarıyla 15 seviye."
+        }
+      ]
+    }
+  ]
+}
