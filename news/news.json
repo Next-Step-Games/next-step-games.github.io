@@ -135,65 +135,77 @@
     {
       "id": "2026-12-promo-treasure-airplane",
       "promotedApp": "com.NextStepGames.TreasureAirplane",
-      "start": "2026-12-11",
-      "popup": false,
-      "priority": 0,
+      "start": "2026-12-15",
+      "popup": true,
+      "priority": 1,
+      "imageUrl": "https://www.nextstepgames.net/news/images/treasure-airplane.jpg",
       "url": "https://play.google.com/store/apps/details?id=com.NextStepGames.TreasureAirplane",
       "texts": [
         {
           "lang": "en",
           "title": "Treasure Airplane",
-          "body": "Fly through checkpoints, dodge obstacles and collect coins as fast as you can. 15 levels with their own leaderboards."
+          "body": "Fly over mountains, seas and cities, dodge bombs, collect coins and find the treasure! Free on Google Play.",
+          "button": "Play free"
         },
         {
           "lang": "fi",
           "title": "Treasure Airplane",
-          "body": "Lennä tarkistuspisteiden läpi, väistele esteitä ja kerää kolikoita niin nopeasti kuin pystyt. 15 tasoa omine tulostauluineen."
+          "body": "Lennä vuorten, merten ja kaupunkien yli, väistele pommeja, kerää kolikoita ja löydä aarre! Ilmainen Google Playssa.",
+          "button": "Pelaa ilmaiseksi"
         },
         {
           "lang": "sv",
           "title": "Treasure Airplane",
-          "body": "Flyg genom kontrollpunkter, undvik hinder och samla mynt så snabbt du kan. 15 banor med egna topplistor."
+          "body": "Flyg över berg, hav och städer, undvik bomber, samla mynt och hitta skatten! Gratis på Google Play.",
+          "button": "Spela gratis"
         },
         {
           "lang": "de",
           "title": "Treasure Airplane",
-          "body": "Fliege durch Checkpoints, weiche Hindernissen aus und sammle so schnell wie möglich Münzen. 15 Level mit eigenen Bestenlisten."
+          "body": "Fliege über Berge, Meere und Städte, weiche Bomben aus, sammle Münzen und finde den Schatz! Kostenlos bei Google Play.",
+          "button": "Gratis spielen"
         },
         {
           "lang": "fr",
           "title": "Treasure Airplane",
-          "body": "Traverse les points de contrôle, évite les obstacles et ramasse les pièces le plus vite possible. 15 niveaux avec leur propre classement."
+          "body": "Survole montagnes, mers et villes, évite les bombes, ramasse des pièces et trouve le trésor ! Gratuit sur Google Play.",
+          "button": "Jouer gratuitement"
         },
         {
           "lang": "es",
           "title": "Treasure Airplane",
-          "body": "Vuela por los puntos de control, esquiva obstáculos y recoge monedas lo más rápido que puedas. 15 niveles con sus propias clasificaciones."
+          "body": "Vuela sobre montañas, mares y ciudades, esquiva bombas, recoge monedas y encuentra el tesoro. ¡Gratis en Google Play!",
+          "button": "Jugar gratis"
         },
         {
           "lang": "it",
           "title": "Treasure Airplane",
-          "body": "Vola attraverso i checkpoint, schiva gli ostacoli e raccogli monete il più in fretta possibile. 15 livelli con le loro classifiche."
+          "body": "Vola sopra montagne, mari e città, schiva le bombe, raccogli monete e trova il tesoro! Gratis su Google Play.",
+          "button": "Gioca gratis"
         },
         {
           "lang": "pt",
           "title": "Treasure Airplane",
-          "body": "Voe pelos pontos de controle, desvie dos obstáculos e colete moedas o mais rápido que puder. 15 fases com rankings próprios."
+          "body": "Voe sobre montanhas, mares e cidades, desvie de bombas, colete moedas e encontre o tesouro! Grátis no Google Play.",
+          "button": "Jogar grátis"
         },
         {
           "lang": "nl",
           "title": "Treasure Airplane",
-          "body": "Vlieg door checkpoints, ontwijk obstakels en verzamel zo snel mogelijk munten. 15 levels met hun eigen ranglijsten."
+          "body": "Vlieg over bergen, zeeën en steden, ontwijk bommen, verzamel munten en vind de schat! Gratis op Google Play.",
+          "button": "Gratis spelen"
         },
         {
           "lang": "pl",
           "title": "Treasure Airplane",
-          "body": "Przelatuj przez punkty kontrolne, omijaj przeszkody i zbieraj monety jak najszybciej. 15 poziomów z własnymi rankingami."
+          "body": "Leć nad górami, morzami i miastami, omijaj bomby, zbieraj monety i znajdź skarb! Za darmo w Google Play.",
+          "button": "Graj za darmo"
         },
         {
           "lang": "tr",
           "title": "Treasure Airplane",
-          "body": "Kontrol noktalarından geç, engellerden kaç ve olabildiğince hızlı altın topla. Kendi liderlik tablolarıyla 15 seviye."
+          "body": "Dağların, denizlerin ve şehirlerin üzerinden uç, bombalardan kaç, altın topla ve hazineyi bul! Google Play'de ücretsiz.",
+          "button": "Ücretsiz oyna"
         }
       ]
     }

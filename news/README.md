@@ -1,7 +1,7 @@
 # News for the games (news.json)
 
 `news.json` is read by every Next Step Games game that has the `com.nextstepgames.news` package (Tic Tac Roll,
-Turnle). It holds notices and ads for our other games. Edit it here and the games show the change the next time
+Turnle, Treasure Airplane). It holds notices and ads for our other games. Edit it here and the games show the change the next time
 they start (no new build needed). Pictures go in `images/` (about 2:1, e.g. 1024 x 500 JPG).
 
 Each item: `id` (unique, never reuse one), `texts` (per language: `lang`, `title`, `body`, optional `button`),
