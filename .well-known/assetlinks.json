@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nextstepgames.turnle",
+      "sha256_cert_fingerprints": [
+        "83:83:35:B8:CD:6C:89:D5:96:BE:37:E9:B2:77:74:45:A7:1C:DD:6E:ED:3A:12:FF:61:C6:E5:9A:73:00:6D:48",
+        "11:57:E5:EF:31:2E:21:EE:34:6D:B2:94:15:09:CE:BD:EE:27:71:68:39:15:A1:15:71:31:C3:80:66:1C:D4:22"
+      ]
+    }
+  }
+]
