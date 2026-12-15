@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Turnle press kit</title>
+<meta name="description" content="Turnle press kit: fact sheet, description, trailers, screenshots and logos.">
+<link rel="icon" href="../../images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cheerful, clear, fact-first like a good indie presskit
+   IDEA: the game's own evening-sky screen: purple sky, candy cubes, comic headings
+   PICTURE: a fan of real phone screenshots beside the icon and title
+   COLOUR and TYPE: indigo sky #2a2470 dominant, candy orange #ff9f1c accent, cube colours; Bangers + Roboto
+   LAYOUT: hero, fact sheet + description, features, videos, screenshot strip, downloads, contact */
+:root{color-scheme:light dark;--sky:#2a2470;--sky2:#3b3496;--deep:#17134a;--ink:light-dark(#1d1a3d,#f2f0ff);--bg:light-dark(#f6f4ff,#14112f);--card:light-dark(#fff,#211d4d);--muted:light-dark(#5b577e,#b9b4e3);--line:light-dark(#e1ddf5,#38326e);--acc:#ff9f1c;--acc2:#ffb648}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Roboto,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05;margin:0 0 .4em;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,44px)}h3{font-size:24px}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{background:radial-gradient(120% 90% at 80% 0%,#5a4fd0 0%,var(--sky2) 35%,var(--sky) 65%,var(--deep) 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,56px);align-items:center}
+.brand{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.brand img{width:88px;height:88px;border-radius:22px;box-shadow:0 8px 24px #0006}
+.hero h1{font-size:clamp(48px,7vw,84px);margin:0;color:#fff;text-shadow:0 4px 0 #0004}
+.tag{font-size:20px;font-weight:500;color:#ffe3b0;margin:0 0 14px}
+.hero p.lead{font-size:17px;max-width:34em;color:#e7e4ff;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:14px;font-weight:700;text-decoration:none;background:linear-gradient(#ffb648,#ff8a00);color:#2a1600;box-shadow:0 4px 0 #b85f00}
+.btn.ghost{background:#ffffff1f;color:#fff;box-shadow:inset 0 0 0 2px #ffffff55}
+.btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.phones{display:flex;justify-content:center;align-items:flex-end;height:clamp(300px,40vw,470px);position:relative}
+.phones img{width:31%;max-width:220px;border-radius:18px;border:4px solid #0d0b2a;box-shadow:0 18px 40px #0008;position:relative}
+.phones img:nth-child(1){transform:rotate(-7deg) translateX(22%);z-index:1}
+.phones img:nth-child(2){z-index:3;transform:translateY(-14px)}
+.phones img:nth-child(3){transform:rotate(7deg) translateX(-22%);z-index:2}
+.cubes{position:absolute;inset:auto 0 0 0;height:14px;background:repeating-linear-gradient(90deg,#e94545 0 40px,#ffcc33 40px 80px,#3fb950 80px 120px,#3d8bff 120px 160px,#ff7ac8 160px 200px,#ff9f1c 200px 240px)}
+.facts{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.sheet dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px}
+.sheet dt{color:var(--muted);font-size:14px}.sheet dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.desc p{max-width:68ch;margin:0 0 1em}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.f h3{color:var(--acc)}.f p{margin:0;color:var(--muted)}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.v{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;min-height:56px}
+.v b{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#2a1600;font-size:15px}
+.v span small{display:block;color:var(--muted);font-size:13px}
+.shots-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.nav button{min-width:44px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px}
+.strip figure{flex:none;width:clamp(170px,22vw,240px);margin:0;scroll-snap-align:start}
+.strip img{width:100%;border-radius:14px;display:block;border:1px solid var(--line)}
+.strip figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.d{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.d .pv{height:120px;border-radius:12px;display:grid;place-items:center;background:light-dark(#eeebff,#2b2660);overflow:hidden}
+.d .pv.dark{background:#17134a}
+.d .pv img{max-width:90%;max-height:100px}
+.d a{font-weight:700;color:var(--acc)}
+.d small{color:var(--muted)}
+.contact{background:var(--sky);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.contact p{color:#e7e4ff;margin:0 0 .6em}
+.mail{font-size:clamp(20px,3vw,28px);font-weight:700;color:#ffe3b0;overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+footer{padding:20px max(5vw,16px);font-size:13px;color:var(--muted);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+footer img{height:36px}
+@media(max-width:820px){.hero .wrap,.facts,.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.phones img:nth-child(2){animation:bob 4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-24px)}}}
+</style>
+</head>
+<body>
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <div class="brand"><img src="img/turnle-icon-512.png" alt="Turnle app icon"><h1>Turnle</h1></div>
+      <p class="tag">Daily Photo Puzzle · Turn. Slide. Solve.</p>
+      <p class="lead">A relaxing puzzle game with a new photo every day. Slide rows and columns that wrap around the edges and rebuild the picture, or match three cubes and blast the board in a chain reaction.</p>
+      <div class="btns">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.nextstepgames.turnle">Get it on Google Play</a>
+        <a class="btn ghost" href="https://youtu.be/XEZgzKNrw_Q">Watch the trailer</a>
+      </div>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <img src="img/phone-1.jpg" alt="">
+      <img src="img/phone-4.jpg" alt="">
+      <img src="img/phone-2.jpg" alt="">
+    </div>
+  </div>
+  <div class="cubes"></div>
+</header>
+
+<section class="band"><div class="wrap facts">
+  <div class="sheet">
+    <h3>Fact sheet</h3>
+    <dl>
+      <dt>Developer</dt><dd>Next Step Games, Finland</dd>
+      <dt>Released</dt><dd>5 December 2026</dd>
+      <dt>Platform</dt><dd>Android (Google Play, phones, tablets and Chromebooks)</dd>
+      <dt>Price</dt><dd>Free to play. Optional ads, one-time Remove Ads purchase, Premium subscription</dd>
+      <dt>Genre</dt><dd>Puzzle, casual</dd>
+      <dt>Languages</dt><dd>English, Portuguese (BR), Spanish, Turkish, Finnish, Swedish, German, French, Italian, Dutch, Polish</dd>
+      <dt>Package</dt><dd>com.nextstepgames.turnle</dd>
+      <dt>Press</dt><dd>turnle@nextstepgames.net</dd>
+      <dt>Website</dt><dd><a href="https://www.nextstepgames.net">nextstepgames.net</a></dd>
+    </dl>
+  </div>
+  <div class="desc">
+    <h2>About the game</h2>
+    <p>Turnle is a relaxing photo puzzle with a fresh picture every day. A beautiful photo is cut into cubes and scrambled. Slide whole rows and columns, they wrap around the edges, and put the picture back together in as few moves as you can. The daily picture is the same for every player, so friends can compare their moves.</p>
+    <p>Beside the daily photo, Turnle has four ways to play. Blast is a quick match-three mode where sliding a row lines up colours that explode in chain reactions with bonus tiles. Pixel Art draws 119 themed pixel pictures from coloured cubes, and Shapes asks you to build a target shape from the cubes on the board. Levels are spread over themed worlds on a level map, with up to three stars each.</p>
+    <p>Boards go from a gentle 3×3 up to 10×10 in Easy, Normal and Hard, so a round fits both a coffee break and a long evening. A guided first level teaches each mode, and a challenge link lets you send the exact same puzzle to a friend.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Key features</h2>
+  <div class="feat">
+    <div class="f"><h3>A new photo every day</h3><p>One daily picture for everyone, following the seasons all year. Keep a streak and share your result.</p></div>
+    <div class="f"><h3>Blast</h3><p>Slide a row, line up three of a colour and watch the board explode in combos with bonus tiles.</p></div>
+    <div class="f"><h3>Pixel Art and Shapes</h3><p>119 themed pixel pictures and shape puzzles built from the same sliding cubes.</p></div>
+    <div class="f"><h3>Challenge a friend</h3><p>Share a link, play the same level and compare moves. In-game friends and a shared leaderboard.</p></div>
+    <div class="f"><h3>Challenge modes</h3><p>Time challenge, Blind, Turned pieces, a weekly tournament and Zen mode with no limits.</p></div>
+    <div class="f"><h3>Play anywhere</h3><p>Cloud save with Google Play Games, 14 achievements, 11 languages, phones, tablets and Chromebooks.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Trailers</h2>
+  <div class="vids">
+    <a class="v" href="https://youtu.be/XEZgzKNrw_Q"><b>▶</b><span>Trailer, English<small>16:9 · YouTube</small></span></a>
+    <a class="v" href="https://youtu.be/0fmeQ8QsHMQ"><b>▶</b><span>Trailer, Português<small>16:9 · YouTube</small></span></a>
+    <a class="v" href="https://youtu.be/CpMAZ34a-6o"><b>▶</b><span>Trailer, Español<small>16:9 · YouTube</small></span></a>
+    <a class="v" href="https://youtu.be/q8-LRZw5kCA"><b>▶</b><span>Trailer, Türkçe<small>16:9 · YouTube</small></span></a>
+    <a class="v" href="https://youtu.be/yICMD405Fgo"><b>▶</b><span>Short, English<small>9:16 · YouTube Shorts</small></span></a>
+    <a class="v" href="https://youtu.be/LXVWStdKeLw"><b>▶</b><span>Short, Português<small>9:16 · YouTube Shorts</small></span></a>
+    <a class="v" href="https://youtu.be/XDf3hBNn374"><b>▶</b><span>Short, Español<small>9:16 · YouTube Shorts</small></span></a>
+    <a class="v" href="https://youtu.be/PUEAxgnb9mM"><b>▶</b><span>Short, Türkçe<small>9:16 · YouTube Shorts</small></span></a>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="shots-head"><h2>Screenshots</h2><div class="nav"><button id="prev" aria-label="Previous screenshots">‹</button> <button id="next" aria-label="Next screenshots">›</button></div></div>
+  <div class="strip" id="strip"></div>
+  <p class="note">1080×1920 JPG. Click a screenshot to download it, or <a href="turnle-presskit.zip" download>download everything as a zip</a>. Free to use in coverage of Turnle.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Logos and art</h2>
+  <div class="dl" id="dl"></div>
+</div></section>
+
+<section class="contact band"><div class="wrap">
+  <div>
+    <h2>Contact</h2>
+    <p>Questions, interviews, review codes and Premium codes for your viewers:</p>
+    <p class="mail">turnle@nextstepgames.net</p>
+  </div>
+  <div>
+    <p>Content creators and reviewers can ask for a free Premium code: Zen mode, the daily picture archive, photo packs and puzzles from your own photos, with no ads.</p>
+    <div class="btns"><a class="btn" href="https://play.google.com/store/apps/details?id=com.nextstepgames.turnle">Google Play page</a></div>
+  </div>
+</div></section>
+
+<footer><img src="img/nsg-icon-512.png" alt="Next Step Games logo"><span>© 2026 Next Step Games. Screenshots, trailers and logos may be used in coverage of Turnle.</span></footer>
+
+<script>{
+const shots=[["phone-1.jpg","Blast: match three and chain combos"],["phone-2.jpg","Slide rows to rebuild the photo, starting at 3×3"],["phone-3.jpg","Four ways to play"],["phone-4.jpg","A new photo puzzle every day"],["phone-5.jpg","Build pixel pictures"],["phone-6.jpg","Shapes: line up the colours"],["phone-7.jpg","Themed worlds on the level map"],["phone-8.jpg","Free play and friend challenges"]];
+const strip=document.getElementById('strip');
+strip.innerHTML=shots.map(([f,c])=>`<figure><a href="img/${f}" download><img src="img/${f}" alt="${c}" loading="lazy"></a><figcaption>${c}</figcaption></figure>`).join('');
+const go=d=>{const w=strip.querySelector('figure').offsetWidth+16;strip.scrollBy({left:d*w*2,behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+strip.tabIndex=0;strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(1);e.preventDefault()}if(e.key==='ArrowLeft'){go(-1);e.preventDefault()}});
+const files=[["turnle-icon-512.png","Turnle app icon","512×512 PNG",""],["feature-graphic.png","Feature graphic","1024×500 PNG",""],["nsg-logo-light.png","Next Step Games logo, light backgrounds","783×240 PNG",""],["nsg-logo-dark.png","Next Step Games logo, dark backgrounds","783×240 PNG","dark"],["nsg-icon-512.png","Next Step Games icon","512×512 PNG",""]];
+document.getElementById('dl').innerHTML=files.map(([f,t,s,k])=>`<div class="d"><div class="pv ${k}"><img src="img/${f}" alt=""></div><strong>${t}</strong><small>${s}</small><a href="img/${f}" download>Download</a></div>`).join('');
+}</script>
+</body>
+</html>
