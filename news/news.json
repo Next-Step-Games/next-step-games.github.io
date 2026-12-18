@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "2026-12-turnle-update-1-0-24",
+      "games": [
+        "com.nextstepgames.turnle"
+      ],
+      "start": "2026-12-18",
+      "maxVersion": "1.0.23",
+      "popup": true,
+      "priority": 10,
+      "imageUrl": "https://www.nextstepgames.net/news/images/turnle.jpg",
+      "url": "https://play.google.com/store/apps/details?id=com.nextstepgames.turnle",
+      "texts": [
+        {
+          "lang": "en",
+          "title": "New Turnle update!",
+          "body": "A new version of Turnle is ready on Google Play with the latest fixes and improvements. Update now, your progress is kept.",
+          "button": "Update now"
+        },
+        {
+          "lang": "fi",
+          "title": "Turnlesta on uusi versio!",
+          "body": "Google Playssa on Turnlen uusi versio, jossa on uusimmat korjaukset ja parannukset. Päivitä nyt, edistymisesi säilyy.",
+          "button": "Päivitä nyt"
+        },
+        {
+          "lang": "sv",
+          "title": "Ny Turnle-uppdatering!",
+          "body": "En ny version av Turnle finns på Google Play med de senaste rättningarna och förbättringarna. Uppdatera nu, dina framsteg sparas.",
+          "button": "Uppdatera nu"
+        },
+        {
+          "lang": "de",
+          "title": "Neues Turnle-Update!",
+          "body": "Eine neue Version von Turnle ist bei Google Play verfügbar, mit den neuesten Korrekturen und Verbesserungen. Jetzt aktualisieren, dein Fortschritt bleibt erhalten.",
+          "button": "Jetzt aktualisieren"
+        },
+        {
+          "lang": "fr",
+          "title": "Nouvelle mise à jour de Turnle !",
+          "body": "Une nouvelle version de Turnle est disponible sur Google Play, avec les dernières corrections et améliorations. Mets à jour maintenant, ta progression est conservée.",
+          "button": "Mettre à jour"
+        },
+        {
+          "lang": "es",
+          "title": "¡Nueva actualización de Turnle!",
+          "body": "Hay una nueva versión de Turnle en Google Play con las últimas correcciones y mejoras. Actualiza ahora, tu progreso se conserva.",
+          "button": "Actualizar ahora"
+        },
+        {
+          "lang": "it",
+          "title": "Nuovo aggiornamento di Turnle!",
+          "body": "Su Google Play c'è una nuova versione di Turnle con le ultime correzioni e migliorie. Aggiorna ora, i tuoi progressi restano salvati.",
+          "button": "Aggiorna ora"
+        },
+        {
+          "lang": "pt",
+          "title": "Nova atualização do Turnle!",
+          "body": "Uma nova versão do Turnle está disponível no Google Play, com as correções e melhorias mais recentes. Atualize agora, seu progresso é mantido.",
+          "button": "Atualizar agora"
+        },
+        {
+          "lang": "nl",
+          "title": "Nieuwe Turnle-update!",
+          "body": "Er staat een nieuwe versie van Turnle klaar op Google Play met de nieuwste verbeteringen en oplossingen. Werk nu bij, je voortgang blijft bewaard.",
+          "button": "Nu bijwerken"
+        },
+        {
+          "lang": "pl",
+          "title": "Nowa aktualizacja Turnle!",
+          "body": "W Google Play jest nowa wersja Turnle z najnowszymi poprawkami i ulepszeniami. Zaktualizuj teraz, Twoje postępy zostaną zachowane.",
+          "button": "Aktualizuj teraz"
+        },
+        {
+          "lang": "tr",
+          "title": "Yeni Turnle güncellemesi!",
+          "body": "Turnle'ın yeni sürümü en son düzeltmeler ve iyileştirmelerle Google Play'de. Şimdi güncelle, ilerlemen korunur.",
+          "button": "Şimdi güncelle"
+        }
+      ]
+    },
+    {
       "id": "2026-12-promo-turnle",
       "promotedApp": "com.nextstepgames.turnle",
       "start": "2026-12-11",
