@@ -1,12 +1,12 @@
 {
   "items": [
     {
-      "id": "2026-12-turnle-update-1-0-24",
+      "id": "2026-12-turnle-update-1-0-28",
       "games": [
         "com.nextstepgames.turnle"
       ],
-      "start": "2026-12-18",
-      "maxVersion": "1.0.23",
+      "start": "2026-12-22",
+      "maxVersion": "1.0.27",
       "popup": true,
       "priority": 10,
       "imageUrl": "https://www.nextstepgames.net/news/images/turnle.jpg",
@@ -14,68 +14,68 @@
       "texts": [
         {
           "lang": "en",
-          "title": "New Turnle update!",
-          "body": "A new version of Turnle is ready on Google Play with the latest fixes and improvements. Update now, your progress is kept.",
+          "title": "Travel the world in Turnle!",
+          "body": "The new version has a trip around the world with 120 new photos, and Swap, a new way to play. Update now, your progress is kept.",
           "button": "Update now"
         },
         {
           "lang": "fi",
-          "title": "Turnlesta on uusi versio!",
-          "body": "Google Playssa on Turnlen uusi versio, jossa on uusimmat korjaukset ja parannukset. Päivitä nyt, edistymisesi säilyy.",
+          "title": "Matkusta maailman ympäri!",
+          "body": "Turnlen uudessa versiossa on matka maailman ympäri, 120 uutta valokuvaa ja uusi pelimuoto Palanvaihto. Päivitä nyt, edistymisesi säilyy.",
           "button": "Päivitä nyt"
         },
         {
           "lang": "sv",
-          "title": "Ny Turnle-uppdatering!",
-          "body": "En ny version av Turnle finns på Google Play med de senaste rättningarna och förbättringarna. Uppdatera nu, dina framsteg sparas.",
+          "title": "Res jorden runt i Turnle!",
+          "body": "Den nya versionen har en resa jorden runt med 120 nya foton och det nya spelläget Byt plats. Uppdatera nu, dina framsteg sparas.",
           "button": "Uppdatera nu"
         },
         {
           "lang": "de",
-          "title": "Neues Turnle-Update!",
-          "body": "Eine neue Version von Turnle ist bei Google Play verfügbar, mit den neuesten Korrekturen und Verbesserungen. Jetzt aktualisieren, dein Fortschritt bleibt erhalten.",
+          "title": "Reise mit Turnle um die Welt!",
+          "body": "Die neue Version bringt eine Weltreise mit 120 neuen Fotos und den neuen Spielmodus Tauschen. Jetzt aktualisieren, dein Fortschritt bleibt erhalten.",
           "button": "Jetzt aktualisieren"
         },
         {
           "lang": "fr",
-          "title": "Nouvelle mise à jour de Turnle !",
-          "body": "Une nouvelle version de Turnle est disponible sur Google Play, avec les dernières corrections et améliorations. Mets à jour maintenant, ta progression est conservée.",
+          "title": "Le tour du monde avec Turnle !",
+          "body": "La nouvelle version propose un tour du monde avec 120 nouvelles photos et un nouveau mode, Échange. Mets à jour maintenant, ta progression est conservée.",
           "button": "Mettre à jour"
         },
         {
           "lang": "es",
-          "title": "¡Nueva actualización de Turnle!",
-          "body": "Hay una nueva versión de Turnle en Google Play con las últimas correcciones y mejoras. Actualiza ahora, tu progreso se conserva.",
+          "title": "¡Da la vuelta al mundo en Turnle!",
+          "body": "La nueva versión trae una vuelta al mundo con 120 fotos nuevas y un nuevo modo, Intercambio. Actualiza ahora, tu progreso se conserva.",
           "button": "Actualizar ahora"
         },
         {
           "lang": "it",
-          "title": "Nuovo aggiornamento di Turnle!",
-          "body": "Su Google Play c'è una nuova versione di Turnle con le ultime correzioni e migliorie. Aggiorna ora, i tuoi progressi restano salvati.",
+          "title": "Il giro del mondo con Turnle!",
+          "body": "La nuova versione porta un giro del mondo con 120 nuove foto e una nuova modalità, Scambio. Aggiorna ora, i tuoi progressi restano salvati.",
           "button": "Aggiorna ora"
         },
         {
           "lang": "pt",
-          "title": "Nova atualização do Turnle!",
-          "body": "Uma nova versão do Turnle está disponível no Google Play, com as correções e melhorias mais recentes. Atualize agora, seu progresso é mantido.",
+          "title": "Dê a volta ao mundo no Turnle!",
+          "body": "A nova versão traz uma volta ao mundo com 120 fotos novas e um novo modo, Troca. Atualize agora, seu progresso é mantido.",
           "button": "Atualizar agora"
         },
         {
           "lang": "nl",
-          "title": "Nieuwe Turnle-update!",
-          "body": "Er staat een nieuwe versie van Turnle klaar op Google Play met de nieuwste verbeteringen en oplossingen. Werk nu bij, je voortgang blijft bewaard.",
+          "title": "Reis de wereld rond in Turnle!",
+          "body": "De nieuwe versie heeft een wereldreis met 120 nieuwe foto's en een nieuwe spelmodus, Wisselen. Werk nu bij, je voortgang blijft bewaard.",
           "button": "Nu bijwerken"
         },
         {
           "lang": "pl",
-          "title": "Nowa aktualizacja Turnle!",
-          "body": "W Google Play jest nowa wersja Turnle z najnowszymi poprawkami i ulepszeniami. Zaktualizuj teraz, Twoje postępy zostaną zachowane.",
+          "title": "Podróż dookoła świata w Turnle!",
+          "body": "Nowa wersja to podróż dookoła świata ze 120 nowymi zdjęciami i nowy tryb gry Zamiana. Zaktualizuj teraz, Twoje postępy zostaną zachowane.",
           "button": "Aktualizuj teraz"
         },
         {
           "lang": "tr",
-          "title": "Yeni Turnle güncellemesi!",
-          "body": "Turnle'ın yeni sürümü en son düzeltmeler ve iyileştirmelerle Google Play'de. Şimdi güncelle, ilerlemen korunur.",
+          "title": "Turnle ile dünya turuna çık!",
+          "body": "Yeni sürümde 120 yeni fotoğraflı bir dünya turu ve yeni oyun modu Değiştir var. Şimdi güncelle, ilerlemen korunur.",
           "button": "Şimdi güncelle"
         }
       ]
@@ -92,57 +92,57 @@
         {
           "lang": "en",
           "title": "Turnle: daily photo puzzle",
-          "body": "A relaxing photo puzzle with a new picture every day. Slide whole rows and columns to put the photo back together."
+          "body": "Drag one piece onto another and they swap places. Rebuild beautiful photos. Travel from Rio to Mount Fuji: every photo level is a real place."
         },
         {
           "lang": "fi",
           "title": "Turnle: päivän kuvapulma",
-          "body": "Rentouttava kuvapulma, jossa on joka päivä uusi kuva. Liu'uta rivejä ja sarakkeita ja kokoa kuva ehjäksi."
+          "body": "Vedä pala toisen päälle, niin ne vaihtavat paikkaa. Kokoa kauniita valokuvia. Matkusta Riosta Fujille: jokainen valokuvataso on oikea paikka."
         },
         {
           "lang": "sv",
           "title": "Turnle: dagens bildpussel",
-          "body": "Ett avkopplande bildpussel med en ny bild varje dag. Skjut hela rader och kolumner för att få ihop bilden igen."
+          "body": "Dra en bit till en annan så byter de plats. Bygg ihop vackra foton igen. Res från Rio till Fuji: varje fotonivå är en riktig plats."
         },
         {
           "lang": "de",
           "title": "Turnle: tägliches Fotopuzzle",
-          "body": "Ein entspannendes Fotopuzzle mit einem neuen Bild jeden Tag. Verschiebe ganze Reihen und Spalten, bis das Foto wieder stimmt."
+          "body": "Ziehe ein Teil auf ein anderes und sie tauschen die Plätze. Setze Fotos zusammen. Reise von Rio bis zum Fuji: Jedes Fotolevel ist ein echter Ort."
         },
         {
           "lang": "fr",
           "title": "Turnle : le puzzle photo du jour",
-          "body": "Un puzzle photo relaxant avec une nouvelle image chaque jour. Fais glisser lignes et colonnes pour reconstituer la photo."
+          "body": "Glisse une pièce sur une autre pour les échanger et reconstitue de belles photos. Voyage de Rio au mont Fuji : chaque niveau photo est un lieu réel."
         },
         {
           "lang": "es",
           "title": "Turnle: puzle de fotos diario",
-          "body": "Un puzle de fotos relajante con una imagen nueva cada día. Desliza filas y columnas enteras para recomponer la foto."
+          "body": "Arrastra una pieza sobre otra y se intercambian. Vuelve a armar fotos preciosas. Viaja de Río al monte Fuji: cada nivel de fotos es un lugar real."
         },
         {
           "lang": "it",
           "title": "Turnle: il puzzle fotografico del giorno",
-          "body": "Un puzzle fotografico rilassante con una nuova immagine ogni giorno. Fai scorrere righe e colonne per ricomporre la foto."
+          "body": "Trascina un pezzo su un altro e si scambiano di posto. Ricomponi splendide foto. Viaggia da Rio al monte Fuji: ogni livello con foto è un luogo reale."
         },
         {
           "lang": "pt",
           "title": "Turnle: quebra-cabeça de fotos diário",
-          "body": "Um quebra-cabeça de fotos relaxante com uma imagem nova todo dia. Deslize linhas e colunas inteiras para montar a foto de novo."
+          "body": "Arraste uma peça até outra e elas trocam de lugar. Monte fotos lindas de novo. Viaje do Rio ao Monte Fuji: cada fase com foto é um lugar real."
         },
         {
           "lang": "nl",
           "title": "Turnle: dagelijkse fotopuzzel",
-          "body": "Een ontspannende fotopuzzel met elke dag een nieuwe foto. Schuif hele rijen en kolommen tot de foto weer klopt."
+          "body": "Sleep een stukje op een ander en ze wisselen van plek. Maak mooie foto's weer heel. Reis van Rio tot de berg Fuji: elk fotolevel is een echte plek."
         },
         {
           "lang": "pl",
           "title": "Turnle: codzienna układanka ze zdjęć",
-          "body": "Relaksująca układanka z nowym zdjęciem każdego dnia. Przesuwaj całe rzędy i kolumny, aby ułożyć zdjęcie."
+          "body": "Przeciągnij element na inny, a zamienią się miejscami. Układaj piękne zdjęcia. Podróżuj od Rio po górę Fudżi: każdy poziom ze zdjęciem to prawdziwe miejsce."
         },
         {
           "lang": "tr",
           "title": "Turnle: günlük fotoğraf bulmacası",
-          "body": "Her gün yeni bir resimle rahatlatıcı bir fotoğraf bulmacası. Fotoğrafı yeniden birleştirmek için satır ve sütunları kaydır."
+          "body": "Bir parçayı diğerinin üzerine sürükle, yer değiştirsinler. Fotoğrafı tamamla. Rio'dan Fuji Dağı'na yolculuk: her fotoğraf seviyesi gerçek bir yer."
         }
       ]
     },
