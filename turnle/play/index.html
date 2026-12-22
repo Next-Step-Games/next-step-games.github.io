@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Turnle challenge</title>
+<meta name="description" content="A friend challenges you in Turnle, the daily photo puzzle.">
+<meta property="og:title" content="Turnle challenge">
+<meta property="og:description" content="A friend challenges you in Turnle. Same board, same shuffle: can you do it in fewer moves?">
+<meta property="og:image" content="https://www.nextstepgames.net/images/turnle.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" type="image/png" href="../../images/favicon.png">
+<link rel="stylesheet" href="../challenge/challenge.css">
+</head>
+<body data-host="play">
+<!-- Friend challenges of Turnle that need version 1.0.28 or newer (Palanvaihto / Swap boards). Same page as turnle/challenge/
+     (challenge.js, challenge.css there), but the button opens turnle://play, which only 1.0.28 and newer have. On an older
+     version, or without the game, it goes to Google Play. Older versions also do not open this address by themselves, as they
+     do turnle/challenge/, where they would ignore the challenge without a word.
+     Game side: Assets/Scripts/Challenges/ChallengeLinks.cs (PlayUrl). -->
+<main class="challenge">
+  <img class="icon" src="../../images/turnle.png" alt="Turnle">
+  <h1 id="title">A friend challenges you!</h1>
+  <p class="what" id="what"></p>
+  <p class="score" id="score"></p>
+  <p class="rules" id="rules">Same board, same shuffle. Fewer moves wins; on a tie, the faster one wins.</p>
+  <a class="btn" id="open" href="#">Open in Turnle</a>
+  <a class="btn" id="get" href="https://play.google.com/store/apps/details?id=com.nextstepgames.turnle" rel="noopener">▶ Get or update it on Google Play</a>
+  <p class="small" id="note">This challenge needs Turnle 1.0.28 or newer. If the game does not open, update it on Google Play and then open this link again.</p>
+</main>
+<script src="../challenge/challenge.js"></script>
+</body>
+</html>
