@@ -81,6 +81,72 @@
       ]
     },
     {
+      "id": "2026-12-promo-beamwick",
+      "promotedApp": "com.nextstepgames.beamwick",
+      "start": "2026-12-23",
+      "popup": true,
+      "priority": 3,
+      "imageUrl": "https://www.nextstepgames.net/news/images/beamwick.jpg",
+      "url": "https://play.google.com/store/apps/details?id=com.nextstepgames.beamwick",
+      "texts": [
+        {
+          "lang": "en",
+          "title": "New game: Beamwick",
+          "body": "Turn mirrors and prisms, guide the light and light up a hidden picture. A calm puzzle with no timer: over 200 levels in 10 worlds."
+        },
+        {
+          "lang": "fi",
+          "title": "Uusi peli: Beamwick",
+          "body": "Käännä peilejä ja prismoja, ohjaa valoa ja sytytä piilossa oleva kuva. Rauhallinen pulmapeli ilman kelloa: yli 200 tasoa 10 maailmassa."
+        },
+        {
+          "lang": "sv",
+          "title": "Nytt spel: Beamwick",
+          "body": "Vrid speglar och prismor, led ljuset och tänd en dold bild. Ett lugnt pussel utan klocka: över 200 nivåer i 10 världar."
+        },
+        {
+          "lang": "de",
+          "title": "Neues Spiel: Beamwick",
+          "body": "Drehe Spiegel und Prismen, lenke das Licht und bring ein verborgenes Bild zum Leuchten. Ein ruhiges Puzzle ohne Uhr: über 200 Level in 10 Welten."
+        },
+        {
+          "lang": "fr",
+          "title": "Nouveau jeu : Beamwick",
+          "body": "Tourne miroirs et prismes, guide la lumière et illumine une image cachée. Un puzzle paisible sans chronomètre : plus de 200 niveaux dans 10 mondes."
+        },
+        {
+          "lang": "es",
+          "title": "Nuevo juego: Beamwick",
+          "body": "Gira espejos y prismas, guía la luz e ilumina una imagen oculta. Un puzle tranquilo sin cronómetro: más de 200 niveles en 10 mundos."
+        },
+        {
+          "lang": "it",
+          "title": "Nuovo gioco: Beamwick",
+          "body": "Gira specchi e prismi, guida la luce e illumina un'immagine nascosta. Un puzzle rilassante senza cronometro: oltre 200 livelli in 10 mondi."
+        },
+        {
+          "lang": "pt",
+          "title": "Novo jogo: Beamwick",
+          "body": "Gire espelhos e prismas, guie a luz e ilumine uma imagem escondida. Um quebra-cabeça calmo, sem cronômetro: mais de 200 fases em 10 mundos."
+        },
+        {
+          "lang": "nl",
+          "title": "Nieuw spel: Beamwick",
+          "body": "Draai spiegels en prisma's, stuur het licht en laat een verborgen plaatje oplichten. Een rustige puzzel zonder klok: meer dan 200 levels in 10 werelden."
+        },
+        {
+          "lang": "pl",
+          "title": "Nowa gra: Beamwick",
+          "body": "Obracaj lustra i pryzmaty, kieruj światłem i rozświetl ukryty obrazek. Spokojna łamigłówka bez zegara: ponad 200 poziomów w 10 światach."
+        },
+        {
+          "lang": "tr",
+          "title": "Yeni oyun: Beamwick",
+          "body": "Aynaları ve prizmaları çevir, ışığı yönlendir ve gizli resmi aydınlat. Süresiz, sakin bir bulmaca: 10 dünyada 200'den fazla bölüm."
+        }
+      ]
+    },
+    {
       "id": "2026-12-promo-turnle",
       "promotedApp": "com.nextstepgames.turnle",
       "start": "2026-12-11",
