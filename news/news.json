@@ -81,6 +81,72 @@
       ]
     },
     {
+      "id": "2026-12-promo-last-one-awake",
+      "promotedApp": "com.nextstepgames.lastoneawake",
+      "start": "2026-12-25",
+      "popup": true,
+      "priority": 4,
+      "imageUrl": "https://www.nextstepgames.net/news/images/last-one-awake.jpg",
+      "url": "https://play.google.com/store/apps/details?id=com.nextstepgames.lastoneawake",
+      "texts": [
+        {
+          "lang": "en",
+          "title": "New game: Last One Awake",
+          "body": "Put a noisy house to sleep in the right order. Everyone makes one last noise, and it can wake the neighbours! A cozy puzzle with no timer: 60 houses, a daily house and an endless street."
+        },
+        {
+          "lang": "fi",
+          "title": "Uusi peli: Viimeinen hereillä",
+          "body": "Nukuta meluisa talo oikeassa järjestyksessä. Jokainen pitää vielä viimeisen metelin, ja se voi herättää naapurit! Leppoisa pulmapeli ilman kelloa: 60 taloa, päivän talo ja loputon katu."
+        },
+        {
+          "lang": "sv",
+          "title": "Nytt spel: Sist vaken",
+          "body": "Söv ett bullrigt hus i rätt ordning. Alla väsnas en sista gång, och det kan väcka grannarna! Ett mysigt pussel utan klocka: 60 hus, dagens hus och en oändlig gata."
+        },
+        {
+          "lang": "de",
+          "title": "Neues Spiel: Als Letzter wach",
+          "body": "Bring ein lautes Haus in der richtigen Reihenfolge ins Bett. Jeder macht noch ein letztes Mal Krach, und der kann die Nachbarn wecken! Ein gemütliches Puzzle ohne Uhr: 60 Häuser, ein tägliches Haus und eine endlose Straße."
+        },
+        {
+          "lang": "fr",
+          "title": "Nouveau jeu : Le dernier éveillé",
+          "body": "Endors un immeuble bruyant dans le bon ordre. Chacun fait un dernier bruit, et il peut réveiller les voisins ! Un puzzle douillet sans chronomètre : 60 immeubles, un immeuble du jour et une rue sans fin."
+        },
+        {
+          "lang": "es",
+          "title": "Nuevo juego: El último despierto",
+          "body": "Duerme un edificio ruidoso en el orden correcto. Todos hacen un último ruido, ¡y puede despertar a los vecinos! Un puzle acogedor sin cronómetro: 60 edificios, un edificio diario y una calle infinita."
+        },
+        {
+          "lang": "it",
+          "title": "Nuovo gioco: L'ultimo sveglio",
+          "body": "Addormenta un palazzo rumoroso nell'ordine giusto. Tutti fanno un ultimo rumore, che può svegliare i vicini! Un puzzle rilassante senza cronometro: 60 palazzi, un palazzo del giorno e una via infinita."
+        },
+        {
+          "lang": "pt",
+          "title": "Novo jogo: O último acordado",
+          "body": "Faça um prédio barulhento dormir na ordem certa. Todo mundo faz um último barulho, e ele pode acordar os vizinhos! Um quebra-cabeça aconchegante, sem cronômetro: 60 prédios, um prédio do dia e uma rua sem fim."
+        },
+        {
+          "lang": "nl",
+          "title": "Nieuw spel: Als laatste wakker",
+          "body": "Breng een lawaaiig huis in de juiste volgorde in slaap. Iedereen maakt nog één keer lawaai, en dat kan de buren wekken! Een gezellige puzzel zonder klok: 60 huizen, een dagelijks huis en een eindeloze straat."
+        },
+        {
+          "lang": "pl",
+          "title": "Nowa gra: Ostatni na nogach",
+          "body": "Uśpij hałaśliwy dom w dobrej kolejności. Każdy narobi hałasu ostatni raz, a to może obudzić sąsiadów! Przytulna łamigłówka bez zegara: 60 domów, dom dnia i niekończąca się ulica."
+        },
+        {
+          "lang": "tr",
+          "title": "Yeni oyun: Son Uyanık",
+          "body": "Gürültülü bir evi doğru sırayla uyut. Herkes son bir gürültü yapar ve bu, komşuları uyandırabilir! Süresiz, keyifli bir bulmaca: 60 ev, günün evi ve sonsuz bir sokak."
+        }
+      ]
+    },
+    {
       "id": "2026-12-promo-beamwick",
       "promotedApp": "com.nextstepgames.beamwick",
       "start": "2026-12-23",
