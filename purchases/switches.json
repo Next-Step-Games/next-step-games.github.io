@@ -1,5 +1,5 @@
 {
   "games": [
-    { "app": "com.nextstepgames.wanderhull", "on": false, "minVersion": "" }
+    { "app": "com.nextstepgames.wanderhull", "on": false, "minVersion": "", "offers": [] }
   ]
 }
