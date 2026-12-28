@@ -1,0 +1,5 @@
+{
+  "games": [
+    { "app": "com.nextstepgames.wanderhull", "on": false, "minVersion": "", "offers": [] }
+  ]
+}
