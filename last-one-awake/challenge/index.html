@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Last One Awake challenge</title>
+<meta name="description" content="A friend challenges you in Last One Awake, the sleepy logic puzzle.">
+<meta property="og:title" content="Last One Awake challenge">
+<meta property="og:description" content="A friend challenges you: put the same noisy house to sleep. Can you get three stars?">
+<meta property="og:image" content="https://www.nextstepgames.net/images/last-one-awake.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" type="image/png" href="../../images/favicon.png">
+<link rel="stylesheet" href="challenge.css">
+</head>
+<body>
+<!-- Friend challenge page of Last One Awake (repo Last-One-Awake: Assets/Scripts/Prompts/FriendShare.cs and Game/FriendChallenge.cs).
+     The game shares .../last-one-awake/challenge/?c=CODE, CODE = 1.day.variant.stars.answer (daily house) or
+     2.seed.difficulty.score.answer (time challenge, score = houses * 100 + tenants). f=PLAYER ID puts the sender on the friend's leaderboard, r=1 = an answer to such a link. The page shows the friend's stars and opens the game with
+     lastoneawake://challenge?c=CODE, or Google Play with the same field in the install referrer, so the challenge waits in the game after
+     installing. Nothing is sent anywhere from here. -->
+<main class="challenge">
+  <img class="icon" src="../../images/last-one-awake.png" alt="Last One Awake">
+  <h1 id="title">A friend challenges you!</h1>
+  <p class="stars" id="stars" role="img" hidden></p>
+  <p class="rules" id="rules">Put the same house to sleep without waking anyone up. The more stars, the better.</p>
+  <a class="btn" id="open" href="#" hidden>Open the game</a>
+  <a class="btn" id="get" href="https://play.google.com/store/apps/details?id=com.nextstepgames.lastoneawake" rel="noopener">▶ Get it on Google Play</a>
+  <p class="small" id="note">If the game does not open, update it on Google Play and open this link again.</p>
+</main>
+<script src="challenge.js"></script>
+</body>
+</html>
