@@ -49,7 +49,9 @@
   // utm_source: these installs show in Play Console beside the recommendations (friend).
   var play = "https://play.google.com/store/apps/details?id=" + app + "&referrer=" + encodeURIComponent("utm_source=challenge&" + query);
   get("get").href = play;
-  if (/android/i.test(navigator.userAgent)) {
+  // A phone that asks for desktop sites calls itself Linux (some browsers Windows), so a touch screen is enough there. Apple devices have no game.
+  var agent = navigator.userAgent;
+  if (/android/i.test(agent) || navigator.maxTouchPoints > 0 && !/iphone|ipad|ipod|macintosh/i.test(agent)) {
     // Chrome goes to Google Play when the game is not installed or is too old to know the link.
     get("open").href = "intent://challenge?" + query + "#Intent;scheme=lastoneawake;package=" + app + ";S.browser_fallback_url=" + encodeURIComponent(play) + ";end";
     get("open").hidden = false;
